@@ -157,10 +157,7 @@ export const JoinExamPage: React.FC = () => {
             </p>
           </div>
 
-          <div className="flex items-center justify-between pt-2">
-            <Link to="/dashboard" className="text-xs font-semibold text-slate-600 hover:text-[#111C2D]">
-              ← Kembali ke Beranda
-            </Link>
+          <div className="flex items-center justify-end pt-2">
             <button
               type="submit"
               className="px-6 py-2.5 bg-[#4A7C59] hover:bg-[#3D6849] text-white text-sm font-semibold rounded-lg flex items-center gap-2"
